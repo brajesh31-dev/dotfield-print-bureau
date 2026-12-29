@@ -7,3 +7,24 @@ The native test suite is dependency-free. Run node --check on both source module
 The actual browser fixture requires pinned test-only Playwright1.62.1 and an already available Chrome-family executable in an approved environment. Set CHROMIUM_PATH; do not run a browser installer. It serves only known local static files under the project prefix and the original 404 for unknown paths. Eight actual journeys cover 1280/768/390/320 widths and both reduced-motion settings. They visit all eight non-lab canonical routes, check loaded original artwork and overflow, then enter the lab via native navigation. Tests verify 77 default samples and actual circle attributes, independent position inspector, cap state, native keyboard pitch draft then touch Apply on narrow screens, 187 actual circles at pitch20, exact center radius, undo, rotated angle30/exposure20 increasing retained count and changing actual circle coordinates and radii, capped center receipt, further undo, radial field and reset, explicit no-op, band field with zero-radius positions omitted from actual SVG, per-control text state, no outside runtime requests, no uncaught errors, reduced motion and real fixture404.
 
 The Pages workflow pins checkout, setup-node, upload-pages-artifact and deployment actions to full SHA. It gates deployment on model and actual hosted existing Chrome checks and uploads only site; only the deploy job has necessary Pages and identity-token permissions. Separate pinned CodeQL scans JS/TS and Actions. No release, package registry, camera/printing access or external service action is configured. Prepared browser fixture code is not evidence of a successful real browser run until the hosted or permitted existing local browser actually completes it.
+
+
+## Initial hosted and independent live evidence
+
+The first complete snapshot was 7ca0a1e7d89d862bf67feea8703ab22b28527579 with all 46 source paths independently verified against exact Git blob IDs. [Pages run 52423070245](https://github.com/brajesh31-dev/dotfield-print-bureau/actions/runs/52423070245) passed the model and actual native browser gates plus deployment. [CodeQL run 52423070210](https://github.com/brajesh31-dev/dotfield-print-bureau/actions/runs/52423070210) passed. Four independently inspected security alert lists reported zero open alerts. Main was the sole branch with zero open pull requests/issues; the repository website/About, sixteen topics, Discussions and branch cleanup were independently confirmed.
+
+The visible opening page and native bench were independently tested, yielding the following observed live receipts. The screenshot showed an actual 11-by-7 dark-circle ramp and visible cobalt registration mark at the center.
+
+| Action | Sample / visible / capped | Mean desired / actual | Inspected position and radius |
+| --- | --- | --- | --- |
+| Default Ramp p30, angle0, e0 | 77/77/28 | 50.00%/44.32% | (180,120), gray50, desired50%, radius11.97, drawn50% |
+| Draft pitch20 | Prior 77/77/28 retained | Prior receipt retained | Prior applied sample retained |
+| Apply pitch20 | 187/187/66 | 50.00%/44.04% | center radius7.98 |
+| Apply pitch30 angle30 exposure20 | 79/79/45 | 68.57%/54.93% | center desired70%, radius13.50, drawn63.62%, capped |
+| Inspect (1,0) | Same applied frame | Same frame mean | (205.98,135), gray57, desired63%, radius13.43, drawn63%, within cap |
+| Undo frame | Restored187/187/66 | Restored pitch20 frame | selected index retained; (200,120), gray56, desired44%, radius7.48 |
+| Reset | Restored77/77/28 | Default50.00%/44.32% | Center restored, zero undo history |
+
+These independent live observations are distinct from the 560 finite-config model oracle and eight native hosted browser journeys. Mean desired and actual percentages are nominal-cell averages over retained samples, not the fraction of a scanned image, a whole rendered plane or physical printed ink coverage. There is no printing calibration claim.
+
+The initial local exact-byte audit covered 27 static paths, root alias, local custom404, 14 unique content-version references, nine canonical/sitemap URLs and eleven original SVG documents. Broad direct public byte and deployed custom404 audit remain explicitly deferred under the environment access boundary; no result for those deferred checks is claimed. Local and hosted fixture checks are distinct. This documentation-only follow-up leaves source modules, artwork, tests and workflows byte-identical and has separately triggered hosted gates whose results must be independently verified. No license, package or release is implied.
