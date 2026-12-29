@@ -1,0 +1,9 @@
+# Original visual and data provenance
+
+The official public [Plinth Studio Framer marketplace listing](https://www.framer.com/marketplace/templates/plinth-studio/) describes a typography-led editorial hierarchy with visual rhythm and large images. It inspired that general composition concept only. No marketplace template was purchased, remixed, downloaded, copied or licensed; no listing artwork, source, content, fonts or proprietary components are included. The reference is a normal user-activated public anchor, not a software integration or official affiliation.
+
+Dotfield Print Bureau is fictional, with no actual clients, event, print workshop, production equipment, print service, booking, sale, endorsement or awards. Four original concept plates, six separate working drawings, favicon, source code and descriptions are independently authored here. The static plates are original vector geometry, not actual output from measured printing equipment or uploaded image data.
+
+The dot bench's input is four fixed mathematical functions. No external image, photo, print sample, sensor reading or real data is used. The values are synthetic grayscale integers and arbitrary graphic coordinates, not real luminance measurement or material/ink behavior. Exposure is a mathematical offset, dot radius follows ideal circle area, and the geometric cap prevents overlap; none is a physical printer calibration, resolution setting, color profile, ink gain model or professional production process. The model's output is not suitable for actual press adjustment or decisions.
+
+No external library is needed at runtime, no third-party media, music, audio, user records or remotely provided artwork are present. This is original source preview only. No separate license, package registry record, external account, commercial or release operation is granted.
