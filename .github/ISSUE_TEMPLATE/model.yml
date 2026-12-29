@@ -1,0 +1,14 @@
+name: Synthetic dot geometry discrepancy
+description: Report finite sampling, radius or nominal-cell coverage mismatch
+body:
+  - type: textarea
+    attributes:
+      label: Field, pitch, angle, exposure and sample ID
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Independent expected arithmetic and actual value
+      description: Use only the fictional synthetic field.
+    validations:
+      required: true
