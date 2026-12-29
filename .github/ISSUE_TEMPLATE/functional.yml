@@ -1,0 +1,16 @@
+name: Portfolio or bench interface
+description: Report a reproducible local route or sample-inspector issue
+body:
+  - type: textarea
+    attributes:
+      label: Page, settings and steps
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Observed and expected behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and viewport
