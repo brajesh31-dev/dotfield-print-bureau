@@ -101,6 +101,14 @@ The official [Plinth Studio page on Framer Marketplace](https://www.framer.com/m
 
 All plate artwork, copy, shape paths and analytic synthetic fields are original. No actual press, physical print output, measured real photograph, external service, clients or commercial activity is represented. No separate distribution license, package registry record or release is granted/configured in this source preview.
 
+## Verified hosted preview
+
+The initial exact 46-path source snapshot ([7ca0a1e7d89d862bf67feea8703ab22b28527579](https://github.com/brajesh31-dev/dotfield-print-bureau/commit/7ca0a1e7d89d862bf67feea8703ab22b28527579)) passed [Pages verification and deployment](https://github.com/brajesh31-dev/dotfield-print-bureau/actions/runs/52423070245) and [CodeQL](https://github.com/brajesh31-dev/dotfield-print-bureau/actions/runs/52423070210). [Open the fictional exhibition](https://brajesh31-dev.github.io/dotfield-print-bureau/) or [visit the dot bench](https://brajesh31-dev.github.io/dotfield-print-bureau/lab.html).
+
+Independent live browser verification observed the opening and actual bench. Default Ramp at pitch30, angle0, exposure0 displayed 77 sample positions, 77 visible dots and 28 capped radii, with mean desired/actual nominal-cell coverage 50.00%/44.32%. The center (180,120) had grayscale50, desired50%, radius11.97 and drawn50%. The screenshot showed an 11-column by 7-row dark circular ramp with the visible cobalt center registration mark. Setting pitch20 left the applied 77-sample receipt unchanged until Apply; then the receipt was 187/187/66, mean50.00%/44.04%, center radius7.98. Applying pitch30, angle30 and exposure20 then displayed79/79/45, mean68.57%/54.93%, center desired70%, radius13.50 and drawn63.62% capped. Inspecting lattice (1,0) showed center (205.98,135), gray57, desired63%, radius13.43, drawn63%, within cap. Undo restored pitch20 and 187/187/66 while retaining the selected lattice index at (200,120), gray56, desired44%, radius7.48. Reset restored defaults and cleared undo history.
+
+These are observed idealized graphic values and nominal-cell ratios, not physically measured print coverage. All four independently inspected security alert lists had zero open alerts at the verification point. These checks describe the tested source snapshot, not a guarantee of future operation or security. The separate broad direct public byte audit and deployed custom-404 check remain deferred under the environment access boundary; local exact-byte and hosted browser fixture checks are distinct.
+
 ## Project guides
 
 - [Analytic fields and exact dot-area model](docs/MODEL.md)
